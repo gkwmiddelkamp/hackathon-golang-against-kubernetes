@@ -1,0 +1,9 @@
+kind: Employee
+apiVersion: custom.hackathon.previder.io/v1alpha1
+metadata:
+  name: "your-own-name"
+spec:
+  firstName: "You"
+  lastName: "Name"
+  department: "DevOps"
+  important: false

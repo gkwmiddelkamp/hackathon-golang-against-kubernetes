@@ -1,0 +1,14 @@
+# -*- mode: Python -*-
+
+docker_build('controller',
+    context='',
+    dockerfile='tilt-deployments/Dockerfile',
+    ignore=[
+        '*',
+        '!**/*.go',
+        '!**/go.mod',
+        '!**/go.sum'
+      ]
+)
+
+k8s_yaml('tilt-deployments/kubernetes.yaml')

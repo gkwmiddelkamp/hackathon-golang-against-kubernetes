@@ -61,7 +61,8 @@ We will make sure that for every employee there will be a deployment spun up for
 For important employees, you will get two replicas instead of just the one.
 
 Copy the contents of `assets/employee/employee_controller.go` to the controller manager employee controller code.
-Look through the code and see what it does.
+> 👉 **Action:**
+> Inspect the given code and determine how it works
 
 After the copy, run this command to create the DeepCopy and apply the new RBAC to the cluster
 ```bash
@@ -71,4 +72,5 @@ make deploy
 
 > 👉 **Action:**
 > Create a few employees and make some important to see the difference in deployment.
+> 
 > Try to alter the CRD and code so you can give an image to an employee to run, this can be either just a version of NGinx or an entirely different image.

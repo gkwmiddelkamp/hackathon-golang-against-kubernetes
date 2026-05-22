@@ -1,4 +1,6 @@
-# Hackathon Kubernetes and Golang
+# Hackathon Golang against Kubernetes
+
+![Project logo](assets/images/pgakc-logo.png)
 
 ## Chapters
 

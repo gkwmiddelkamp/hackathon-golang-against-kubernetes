@@ -60,7 +60,7 @@ A CRD can just be an administrative resource or have some action depending on it
 We will make sure that for every employee there will be a deployment spun up for that employee.
 For important employees, you will get two replicas instead of just the one.
 
-Copy the contents of `assets/employee/employee_controller.go` to the controller manager employee controller code.
+Copy the contents of [assets/employee/employee_controller.go](../assets/employee/employee_controller.go) to the controller manager employee controller code.
 > 👉 **Action:**
 > Inspect the given code and determine how it works
 

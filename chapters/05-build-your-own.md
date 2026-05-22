@@ -71,7 +71,7 @@ In the `internal/controller/core/pod_controller.go` file, find the following lin
 ```text
 // TODO(user): your logic here
 ```
-Replace the comment with the following code. For a breakdown of the code, check the [assets/code/go-function.md](assets/code/go-function.md) file.
+Replace the comment with the following code. For a breakdown of the code, check the [assets/code/go-function.md](../assets/code/go-function.md) file.
 ```go
 pod := &corev1.Pod{}
 if err := r.Get(ctx, req.NamespacedName, pod); err != nil {

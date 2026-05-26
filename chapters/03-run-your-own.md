@@ -54,10 +54,10 @@ kubectl scale deployment/nginx --replicas=4
 > 👉 **Action:**
 > Check out the `get pod` output and wait until the four replicas are Running.
 >
-> When they are running, open the logging to the deployment again and refresh the webbrowser a few times.
+> When they are running, open the logging to the deployment again and refresh the web browser a few times.
 
-The logging should appear only once every 4 refreshes as Kubernetes does a Round Robin load balancing by default.
-It is possible to get the logging of all 4 pods using the logs command. We filter the logging based on pod labels.
+The logging should appear only once every four refreshes as Kubernetes does a Round Robin load balancing by default.
+It is possible to get the logging of all four pods using the logs command. We filter the logging based on pod labels.
 
 ```bash
 kubectl logs -f -l app=nginx
@@ -96,7 +96,7 @@ This command will first spin up a new pod before deleting the old one. Based on 
 
 Restart the deployment again while checking the pods with the following command
 ```bash
-watch -n 2 kubectl get pods
+watch -n 1 kubectl get pods
 ```
 
 

@@ -50,6 +50,8 @@ After running the `make` commands to create the DeepCopy and CRD in the cluster,
 kubectl get crd
 ```
 
+Or inspect the CRD contents with `kubectl explain employee` and `kubectl explain employee.spec`.
+
 To create an employee, apply the manifest from `assets/employee/manifest.yaml` to the cluster.
 
 > 👉 **Action:**

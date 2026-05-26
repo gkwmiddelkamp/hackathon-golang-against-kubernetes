@@ -82,13 +82,16 @@ if err := r.Get(ctx, req.NamespacedName, pod); err != nil {
 log.Println("Found pod", "name", pod.Name, "phase", pod.Status.Phase, "ip address", pod.Status.PodIP)
 ```
 After saving the file, the tab in Tilt should automatically pick up the change and start building.
+If your IDE does not automatically add it, add the import `log`.
 
 When the build and upload to the local registry are done, check the logging for the pod status.
+
+Sometimes Tilt does not do things in the right order, try to redeploy or restart tilt if you get errors about unpullable images or service account permissions.
 
 You should be seeing the pod name, state, and ip addresses being reconciled.
 
 ### Force reconcile
-A forced reconcile can be useful when you want your controller to re-check a resource even though Kubernetes did not receive a normal watch event for it.
+A forced reconciling can be useful when you want your controller to re-check a resource even though Kubernetes did not receive a normal watch event for it.
 It is also useful when the controller depends on external systems that Kubernetes does not automatically watch, such as cloud APIs, DNS providers, databases, or other services. If the external state changed outside Kubernetes, a forced reconcile lets the controller compare the current external state with the desired state again and repair any drift.
 Common cases include:
 * Retrying after a temporary failure
@@ -107,6 +110,10 @@ if strings.HasPrefix(pod.Name, "coredns") {
   return ctrl.Result{RequeueAfter: time.Second * 3}, nil
 }
 ```
+
+Required extra imports:
+- "strings"
+- "time"
 
 ## Service status updating
 Some useful and common things to update are the `Status` and `Conditions` of resources.

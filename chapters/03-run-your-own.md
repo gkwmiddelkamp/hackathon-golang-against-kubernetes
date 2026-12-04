@@ -66,7 +66,7 @@ kubectl logs -f -l app=nginx
 ### CLI access
 Depending on the entrypoint of the image, you can exec into a running container. Run the following command to change the index.html file in the connected pod.
 ```bash
-kubectl exec deployment/nginx -- sed -i 's/nginx!/previder!/g' /usr/share/nginx/html/index.html
+kubectl exec deployment/nginx -- sed -i 's/nginx!/PNCK!/g' /usr/share/nginx/html/index.html
 ```
 
 and refresh the webpage a few times to see the result.

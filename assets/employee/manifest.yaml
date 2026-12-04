@@ -1,5 +1,5 @@
 kind: Employee
-apiVersion: custom.hackathon.previder.io/v1alpha1
+apiVersion: custom.hackathon.pnck.nl/v1alpha1
 metadata:
   name: "your-own-name"
 spec:

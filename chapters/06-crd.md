@@ -44,7 +44,7 @@ Department string `json:"department,omitempty"`
 Important  bool    `json:"important,omitempty"`
 ```
 
-After running the `make` commands to create the DeepCopy and CRD in the cluster, the controller-manager should start and kubectl should have the `employee.custom.hackathon.previder.io` kind available.
+After running the `make` commands to create the DeepCopy and CRD in the cluster, the controller-manager should start and kubectl should have the `employee.custom.hackathon.pnck.nl` kind available.
 
 ```bash
 kubectl get crd

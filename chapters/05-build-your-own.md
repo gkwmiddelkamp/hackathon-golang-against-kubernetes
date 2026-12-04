@@ -8,7 +8,7 @@ We will also define our own **Custom Resource Definitions**, or **CRDs**, which 
 Navigate to the created folder for this hackathon and run the following command to create a new project.
 
 ```bash
-kubebuilder init --domain hackathon.previder.io --repo hackathon.previder.io/myoperator --multigroup=true
+kubebuilder init --domain hackathon.pnck.nl --repo hackathon.pnck.nl/myoperator --multigroup=true
 ```
 
 This scaffolds a full project including `cmd/main.go`, `Dockerfile`, `Makefile` and other necessary files.

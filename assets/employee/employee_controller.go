@@ -13,7 +13,7 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	logf "sigs.k8s.io/controller-runtime/pkg/log"
 
-	customv1alpha1 "hackathon.previder.io/myoperator/api/custom/v1alpha1"
+	customv1alpha1 "hackathon.pnck.nl/myoperator/api/custom/v1alpha1"
 )
 
 // EmployeeReconciler reconciles a Employee object
@@ -22,9 +22,9 @@ type EmployeeReconciler struct {
 	Scheme *runtime.Scheme
 }
 
-// +kubebuilder:rbac:groups=custom.hackathon.previder.io,resources=employees,verbs=get;list;watch;create;update;patch;delete
-// +kubebuilder:rbac:groups=custom.hackathon.previder.io,resources=employees/status,verbs=get;update;patch
-// +kubebuilder:rbac:groups=custom.hackathon.previder.io,resources=employees/finalizers,verbs=update
+// +kubebuilder:rbac:groups=custom.hackathon.pnck.nl,resources=employees,verbs=get;list;watch;create;update;patch;delete
+// +kubebuilder:rbac:groups=custom.hackathon.pnck.nl,resources=employees/status,verbs=get;update;patch
+// +kubebuilder:rbac:groups=custom.hackathon.pnck.nl,resources=employees/finalizers,verbs=update
 // +kubebuilder:rbac:groups=apps,resources=deployments,verbs=get;list;watch;create;update;patch;delete
 
 // Reconcile is part of the main kubernetes reconciliation loop which aims to
@@ -101,7 +101,7 @@ func (r *EmployeeReconciler) buildDeployment(deploymentName, namespace string, e
 					Containers: []corev1.Container{
 						{
 							Name:  "nginx",
-							Image: "registry-proxy.previder.io/dockerhub/nginx:latest",
+							Image: "docker.io/nginx:latest",
 						},
 					},
 				},

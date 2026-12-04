@@ -22,7 +22,7 @@ controller written in Go with
 No cloud account, no production cluster, and no destructive steps: at the end
 of the guide you tear everything down again.
 
-_A hackathon by [PNCK Projects](https://pnck.nl)._
+_A hackathon by [Gijs Middelkamp](https://github.com/gkwmiddelkamp)._
 
 ## What will you learn?
 
